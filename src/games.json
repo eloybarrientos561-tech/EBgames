@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "category": "Puzzle",
+    "url": "https://play2048.co/",
+    "thumbnail": "https://img.poki.com/cdn-cgi/image/quality=70,width=600,height=600,fit=cover,g=0.5x0.5,f=auto/460fb41d1a89d0f507b9492e859b8be9.png"
+  },
+  {
+    "id": "tetris",
+    "title": "Tetris",
+    "category": "Classic",
+    "url": "https://tetris.com/play-tetris",
+    "thumbnail": "https://tetris.com/img/tetris-logo.png"
+  },
+  {
+    "id": "slope",
+    "title": "Slope",
+    "category": "Action",
+    "url": "https://slopegame.io/slope-game.embed",
+    "thumbnail": "https://slopegame.io/images/slope-game.png"
+  },
+  {
+    "id": "cookie-clicker",
+    "title": "Cookie Clicker",
+    "category": "Idle",
+    "url": "https://orteil.dashnet.org/cookieclicker/",
+    "thumbnail": "https://orteil.dashnet.org/cookieclicker/img/introcookie2.png"
+  },
+  {
+    "id": "paper-io",
+    "title": "Paper.io 2",
+    "category": "IO Games",
+    "url": "https://paper-io.com/",
+    "thumbnail": "https://img.poki.com/cdn-cgi/image/quality=70,width=600,height=600,fit=cover,g=0.5x0.5,f=auto/36423069a19d7d45f3408c02c6104bc1.png"
+  },
+  {
+    "id": "minecraft-classic",
+    "title": "Minecraft Classic",
+    "category": "Sandbox",
+    "url": "https://classic.minecraft.net/",
+    "thumbnail": "https://classic.minecraft.net/favicon.png"
+  },
+  {
+    "id": "retro-bowl",
+    "title": "Retro Bowl",
+    "category": "Sports",
+    "url": "https://game316043.konggames.com/game/316043/33580/retro-bowl/",
+    "thumbnail": "https://img.poki.com/cdn-cgi/image/quality=70,width=600,height=600,fit=cover,g=0.5x0.5,f=auto/54de01e1-e1e3-4de0-a0aa-d7593c6f491c.png"
+  },
+  {
+    "id": "bitlife",
+    "title": "BitLife",
+    "category": "Sim",
+    "url": "https://bitlifeonline.com/bitlife.embed",
+    "thumbnail": "https://bitlifeonline.com/favicon.png"
+  }
+]
